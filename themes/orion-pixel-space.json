@@ -1,0 +1,57 @@
+{
+  "id": "orion-pixel-space",
+  "label": "Orion Pixel Space",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a080f",
+    "foreground": "#f8e0f0",
+    "primary": "#f06090",
+    "primaryForeground": "#130810",
+    "codeForeground": "#c8d8f8",
+    "sidebar": "#100c18",
+    "card": "#171122",
+    "homeGlow": "#ca58804a",
+    "border": "#f8e0f018",
+    "cardBorder": "#c094b434",
+    "link": "#a8caff",
+    "success": "#7ce8c2",
+    "warning": "#f7c978",
+    "error": "#ff7894",
+    "sidebarStrong": "#07050b",
+    "cardStrong": "#1e162c",
+    "borderStrong": "#f8e0f02e",
+    "cardBorderStrong": "#e47ca055"
+  },
+  "syntax": {
+    "comment": "#9484ac",
+    "punctuation": "#b8a6cc",
+    "property": "#f2a8c8",
+    "deleted": "#ff7894",
+    "inserted": "#7ce8c2",
+    "tag": "#f478a2",
+    "constant": "#e4a4f0",
+    "number": "#f7c978",
+    "string": "#82e4c2",
+    "attrName": "#a2c6ff",
+    "builtin": "#d4a6ff",
+    "operator": "#d2bedc",
+    "variable": "#f8e0f0",
+    "attrValue": "#82e4c2",
+    "keyword": "#f278a4",
+    "function": "#9bc6ff",
+    "className": "#d4a6ff",
+    "regex": "#f7c978"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/orion-pixel-orbit.svg",
+      "rendering": "pixelated",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/orion-pixel-orbit.svg",
+      "rendering": "pixelated",
+      "opacity": 0.28
+    }
+  }
+}

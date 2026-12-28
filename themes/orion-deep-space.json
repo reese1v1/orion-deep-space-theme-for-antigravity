@@ -1,0 +1,57 @@
+{
+  "id": "orion-deep-space",
+  "label": "Orion Deep Space",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d0a0e",
+    "foreground": "#f3eaf0",
+    "primary": "#e2587e",
+    "primaryForeground": "#14090d",
+    "codeForeground": "#decbe8",
+    "sidebar": "#110d12",
+    "card": "#181219",
+    "homeGlow": "#ab476642",
+    "border": "#f3eaf014",
+    "cardBorder": "#c17d9c28",
+    "link": "#92bef5",
+    "success": "#7dd4b5",
+    "warning": "#ebb975",
+    "error": "#f27988",
+    "sidebarStrong": "#09070a",
+    "cardStrong": "#1e1620",
+    "borderStrong": "#f3eaf028",
+    "cardBorderStrong": "#d88eab48"
+  },
+  "syntax": {
+    "comment": "#9c8798",
+    "punctuation": "#b8a3b5",
+    "property": "#e6b3d1",
+    "deleted": "#f27988",
+    "inserted": "#7dd4b5",
+    "tag": "#f07e94",
+    "constant": "#e8a5c8",
+    "number": "#f0be7a",
+    "string": "#88d4b7",
+    "attrName": "#9ac4f5",
+    "builtin": "#d6a4e8",
+    "operator": "#c9b3c4",
+    "variable": "#f3eaf0",
+    "attrValue": "#88d4b7",
+    "keyword": "#ea7a9d",
+    "function": "#95bff5",
+    "className": "#d6a4e8",
+    "regex": "#ebb975"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/orion-nebula-ai.jpg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/orion-nebula-ai.jpg",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
